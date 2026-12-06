@@ -245,8 +245,6 @@ K-means needs the **number of clusters k up front**. Hierarchical clustering bui
 
 <a href="https://github.com/Muneeb1214-UNSM?tab=repositories"><img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Muneeb1214-UNSM&layout=compact&hide_border=true&bg_color=0D1424&title_color=22D3EE&text_color=C9D5E3" alt="Most used languages (languages service unavailable)"/></a>
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Muneeb1214-UNSM&bg_color=0D1424&color=8B98A9&line=3B82F6&point=22D3EE&area=true&area_color=A855F7&hide_border=true&radius=12" alt="Contribution activity graph (graph service unavailable)"/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muneeb1214-UNSM/Muneeb1214-UNSM/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Muneeb1214-UNSM/Muneeb1214-UNSM/output/github-contribution-grid-snake.svg"/>
