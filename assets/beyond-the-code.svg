@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="I believe technology should not just demonstrate what is possible; it should solve problems that actually matter.">
+<title>I believe technology should not just demonstrate what is possible; it should solve problems that actually matter.</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#3B82F6"/><stop offset="1" stop-color="#A855F7"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/></linearGradient>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="50"/></filter>
+  <clipPath id="c"><rect width="1000" height="300" rx="24"/></clipPath></defs>
+<style>
+  .q { font: 800 120px Georgia,serif; }
+  .l { font: 600 27px 'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif; fill: #E6EDF3; }
+  .a { font: 500 17px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; fill: #22D3EE; }
+  .k { font: 700 14px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; letter-spacing: 3px; fill: #8B98A9; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+</style>
+<g clip-path="url(#c)">
+  <rect width="1000" height="300" fill="#070B17"/>
+  <circle cx="860" cy="60" r="140" fill="#A855F7" opacity=".18" filter="url(#blur)"/>
+  <circle cx="120" cy="280" r="140" fill="#22D3EE" opacity=".12" filter="url(#blur)"/>
+</g>
+<rect x=".5" y=".5" width="999" height="299" rx="24" fill="none" stroke="url(#g)" stroke-opacity=".45"/>
+<text x="60" y="66" class="k">BEYOND THE CODE</text>
+<text x="52" y="170" class="q" fill="url(#g)" opacity=".35">“</text>
+<text x="120" y="135" class="l w">I believe technology should not just demonstrate what is possible;</text>
+<text x="120" y="177" class="l w" style="animation-delay:.6s">it should solve problems that actually matter.</text>
+<rect x="120" y="210" width="0" height="3" rx="1.5" fill="url(#g)">
+  <animate attributeName="width" from="0" to="160" begin="1.2s" dur="1s" fill="freeze"/></rect>
+<text x="120" y="250" class="a w" style="animation-delay:1.4s">— Muneeb Haider</text>
+</svg>

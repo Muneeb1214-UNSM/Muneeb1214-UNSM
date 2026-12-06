@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160" role="img" aria-label="Thanks for visiting">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#3B82F6"/><stop offset="1" stop-color="#A855F7"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/></linearGradient></defs>
+<style>.f { font: 600 18px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; fill: #E6EDF3; } 
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<path d="M0 70 C200 30 400 110 600 70 S1000 30 1200 70 V160 H0Z" fill="url(#g)" opacity=".25"><animate attributeName="d" values="M0 70 C200 30 400 110 600 70 S1000 30 1200 70 V160 H0Z;M0 80 C200 120 400 40 600 80 S1000 120 1200 80 V160 H0Z;M0 70 C200 30 400 110 600 70 S1000 30 1200 70 V160 H0Z" dur="8s" repeatCount="indefinite"/></path>
+<path d="M0 80 C200 120 400 40 600 80 S1000 120 1200 80 V160 H0Z" fill="url(#g)" opacity=".45"><animate attributeName="d" values="M0 80 C200 120 400 40 600 80 S1000 120 1200 80 V160 H0Z;M0 70 C200 30 400 110 600 70 S1000 30 1200 70 V160 H0Z;M0 80 C200 120 400 40 600 80 S1000 120 1200 80 V160 H0Z" dur="10s" repeatCount="indefinite"/></path>
+<text x="600" y="132" text-anchor="middle" class="f">thanks for visiting  ·  keep learning, keep building</text>
+</svg>

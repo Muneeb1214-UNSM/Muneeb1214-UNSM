@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="section divider">
+<defs>
+  <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#3B82F6" stop-opacity=".6"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></linearGradient>
+  <radialGradient id="p"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="11" width="1200" height="2" fill="url(#l)"/>
+<ellipse cx="0" cy="12" rx="70" ry="5" fill="url(#p)">
+  <animate attributeName="cx" values="100;1100;100" dur="6s" repeatCount="indefinite"/></ellipse>
+<circle cx="600" cy="12" r="4" fill="#A855F7"><animate attributeName="r" values="3;5;3" dur="2s" repeatCount="indefinite"/></circle>
+</svg>
